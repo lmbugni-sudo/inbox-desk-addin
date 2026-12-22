@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inbox Desk</title>
+  <link rel="stylesheet" href="taskpane.css">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="msal-browser.min.js"></script>
+  <script src="rules.js"></script>
+  <script src="demo.js"></script>
+</head>
+<body>
+  <header>
+    <nav id="tabs" role="tablist">
+      <button role="tab" data-tab="inbox">Inbox</button>
+      <button role="tab" data-tab="email">This email</button>
+      <button role="tab" data-tab="settings">Settings</button>
+    </nav>
+    <div id="banner" hidden></div>
+    <div id="busy" hidden></div>
+  </header>
+  <main id="view"></main>
+  <div id="picker" hidden></div>
+  <div id="toast" hidden role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
